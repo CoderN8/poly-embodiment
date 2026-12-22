@@ -206,7 +206,7 @@ Transform:
   m_GameObject: {fileID: 30293120}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0.725, z: 1.752}
+  m_LocalPosition: {x: 0, y: 0.8, z: 1.752}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -580,7 +580,7 @@ GameObject:
   - component: {fileID: 1554283533}
   - component: {fileID: 1554283534}
   - component: {fileID: 1554283536}
-  - component: {fileID: 1554283535}
+  - component: {fileID: 1554283537}
   m_Layer: 0
   m_Name: PolyBehavior
   m_TagString: Untagged
@@ -678,19 +678,6 @@ MonoBehaviour:
   horizontalRange: 2
   verticalRange: 2
   transitionSpeed: 8
---- !u!114 &1554283535
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1554283528}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: addf3af1b7d1d034f924bf18c37fff32, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PolyAnimationTest
-  gestureDuration: 3
 --- !u!114 &1554283536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -709,6 +696,22 @@ MonoBehaviour:
   IdleAnimationValue: 0
   layeredAnimationDefaultState: Default
   AnimationFadeLength: 0.5
+--- !u!114 &1554283537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1554283528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a09cedabbe2d734494e7c78e88cd72b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PolyBehaviorController
+  activity: 0
+  testReaction: 0
+  testDuration: 3
+  applyDefaultFace: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
