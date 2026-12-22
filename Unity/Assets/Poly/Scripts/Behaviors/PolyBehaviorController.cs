@@ -31,6 +31,7 @@ public class PolyBehaviorController : MonoBehaviour
 {
     [Header("Activity")]
     [SerializeField] private PolyActivity activity;
+    public PolyActivity Activity => activity;
 
     [Header("Diagnostic Controls")]
     [SerializeField] private PolyReaction testReaction;
