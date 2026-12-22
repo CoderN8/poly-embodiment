@@ -31,3 +31,11 @@
 *.log
 .DS_Store
 Thumbs.db
+.vs/
+*.csproj
+*.sln
+*.user
+
+# Third-party Asset Store content
+/Unity/Assets/AnimeGirlIdleAnimations_free/
+/Unity/Assets/AnimeGirlIdleAnimations_free.meta
